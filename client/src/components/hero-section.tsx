@@ -11,23 +11,25 @@ export function HeroSection() {
   return (
     <section id="home" className="min-h-screen flex items-center relative overflow-hidden pt-20">
       {/* Background Video */}
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 z-0">
         <video
           autoPlay
           muted
           loop
           playsInline
-          className="w-full h-full object-cover opacity-30"
+          className="w-full h-full object-cover opacity-40"
           onLoadStart={() => console.log('Video loading...')}
           onError={(e) => console.log('Video not found at /ss.mp4, add your video file to public folder')}
+          poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Crect width='100' height='100' fill='%23000'/%3E%3C/svg%3E"
         >
           <source src="/ss.mp4" type="video/mp4" />
           <source src="./ss.mp4" type="video/mp4" />
           <source src="../ss.mp4" type="video/mp4" />
         </video>
-        <div className="absolute inset-0 bg-gradient-to-br from-background/70 via-background/50 to-background/70"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-background/60 via-transparent to-background/60"></div>
+        <div className="absolute inset-0 bg-black/20"></div>
       </div>
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="container mx-auto px-6 relative z-20">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div data-aos="fade-right" data-aos-duration="1000">
             <h1 className="text-6xl md:text-7xl font-bold mb-6 hero-text leading-tight">
