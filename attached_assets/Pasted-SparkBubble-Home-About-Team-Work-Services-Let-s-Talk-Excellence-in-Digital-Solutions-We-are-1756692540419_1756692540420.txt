@@ -1,0 +1,305 @@
+SparkBubble
+Home
+About
+Team
+Work
+Services
+Let's Talk
+Excellence
+in Digital Solutions
+We are a team of AI & Full-Stack developers passionate about innovation. Specializing in AI, Machine Learning, and modern web technologies to create intelligent digital solutions.
+
+100%
+UPTIME
+10
+PRODUCTS
+7/7
+SUPPORT
+Get Started
+View Demo
+StockTrack.jsx
+1
+<div className="inventory">
+2
+const trackStock = () => {
+3
+return innovation.active
+4
+}
+React
+Node.js
+MongoDB
+TypeScript
+🚀 Our Expertise
+What We Do
+Full-stack development with AI/ML expertise that transforms your digital vision into reality
+
+💻
+Web Development
+Modern, responsive websites built with React and Node.js
+
+🤖
+AI & Machine Learning
+Custom AI solutions using Python, TensorFlow, and advanced NLP
+
+🔗
+API Development
+RESTful APIs and backend services with Flask and Express.js
+
+📊
+Data Analysis
+Sentiment analysis, trend prediction, and data visualization
+
+Meet Our Team
+Experts in AI, Machine Learning, and Full-Stack Development
+
+Youssef DidiAVAILABLE
+Youssef Didi
+System Administrator & Network Engineer | AI Integration Specialist
+
+Expert in system administration, network infrastructure, and AI-powered solutions. Building robust, scalable systems for modern enterprises.
+
+SYSTEM ADMINISTRATION
+NETWORK SECURITY
+AI INTEGRATION
+FULL STACK DEVELOPMENT
+3+
+YEARS EXPERIENCE
+20+
+PROJECTS DELIVERED
+12+
+TECHNOLOGIES MASTERED
+Taha ElatouiAVAILABLE
+Taha Elatoui
+Full Stack JavaScript Developer | Backend Architecture Expert | AI Engineer
+
+Specialized in building scalable web applications, robust backend systems, and AI-powered solutions. Expert in performance optimization and system architecture.
+
+JAVASCRIPT/NODE.JS
+BACKEND ARCHITECTURE
+AI & MACHINE LEARNING
+SYSTEM SCALING
+4+
+YEARS EXPERIENCE
+35+
+PROJECTS DELIVERED
+18+
+TECHNOLOGIES MASTERED
+Abdelmoiz AzlaniAVAILABLE
+Abdelmoiz Azlani
+Data Engineering Specialist | Machine Learning Engineer | AI Integration Expert
+
+Transforming raw data into actionable insights through advanced ML algorithms and AI solutions. Building intelligent systems that drive business value.
+
+DATA ENGINEERING
+MACHINE LEARNING
+AI & DEEP LEARNING
+FULL STACK DEVELOPMENT
+4+
+YEARS EXPERIENCE
+20+
+PROJECTS DELIVERED
+14+
+TECHNOLOGIES MASTERED
+Ilias NaouiAVAILABLE
+Ilias Naoui
+Data Engineering Enthusiast | ETL Specialist | Big Data & Cloud Solutions Developer
+
+Passionate about data engineering, implementing efficient ETL processes, and leveraging Big Data technologies with cloud-native solutions for scalable data pipelines.
+
+ETL & DATA PIPELINES
+BIG DATA TECHNOLOGIES
+CLOUD SOLUTIONS
+FULL STACK DEVELOPMENT
+3+
+YEARS EXPERIENCE
+18+
+PROJECTS DELIVERED
+16+
+TECHNOLOGIES MASTERED
+Featured Projects
+Exceptional digital solutions that deliver measurable results
+
+SourireCare Healthcare PlatformHEALTHCARE
+SourireCare
+Live
+Comprehensive healthcare platform connecting patients with care providers through telemedicine.
+
+React
+Node.js
+PostgreSQL
+100%
+User Engagement
+Visit Website
+PRESTIGIOUS E-commerce PlatformE-COMMERCE
+PRESTIGIOUS
+Live
+Luxury accessories e-commerce platform specializing in jewelry, watches, and fashion accessories for men and women in Morocco.
+
+React
+Node.js
+MongoDB
+Express
+120%
+Revenue Growth
+Visit Website
+BOXMEDIA Digital AgencyDIGITAL AGENCY
+BOXMEDIA
+Live
+Full-service digital agency specializing in web development, mobile apps, and digital marketing solutions across Morocco.
+
+React
+Node.js
+MongoDB
+Express
+10
+Projects Delivered
+Visit Website
+⚡ Our Methodology
+Our Process
+How we bring your digital vision to life through our proven methodology
+
+01
+Discovery & Analysis
+We dive deep into your business goals, target audience, and technical requirements. Through comprehensive research and stakeholder interviews, we understand your vision and define project scope.
+
+Requirements Gathering
+Market Research
+Technical Assessment
+02
+Strategy & Architecture
+We develop a comprehensive technical strategy and system architecture. This includes technology stack selection, database design, API planning, and creating a detailed development roadmap.
+
+System Architecture
+Technology Stack
+Development Roadmap
+03
+Design & Prototyping
+We create beautiful, functional user experiences with modern UI/UX design principles. From wireframes to high-fidelity prototypes, we ensure every interaction is intuitive and engaging.
+
+UI/UX Design
+Interactive Prototypes
+Design Systems
+04
+Development & Integration
+Our full-stack development brings your vision to life. We build robust frontend interfaces, scalable backend systems, and integrate AI/ML capabilities using modern technologies and best practices.
+
+Frontend Development
+Backend APIs
+AI/ML Integration
+05
+Testing & Launch
+We rigorously test every component, optimize performance, and ensure security. After thorough quality assurance, we deploy your solution and provide ongoing support and maintenance.
+
+Quality Assurance
+Performance Optimization
+Deployment & Support
+Technologies We Use
+Our expertise in modern technologies drives exceptional results
+
+⚛️
+React
+95%
+🟢
+Node.js
+90%
+🚂
+Express.js
+85%
+💨
+Tailwind CSS
+80%
+🗄️
+NoSQL
+80%
+🐳
+Docker
+75%
+📘
+TypeScript
+85%
+🎨
+UI/UX Design
+80%
+Why Choose Us
+Expertise that delivers exceptional results
+
+Premium Quality
+We deliver pixel-perfect designs and code that exceeds industry standards with meticulous attention to detail.
+
+Lightning Fast
+Our solutions are optimized for speed and performance, ensuring your users have the best experience possible.
+
+Expert Team
+Our seasoned professionals have years of experience building world-class digital solutions for global brands.
+
+Full-Stack Solutions
+From design to deployment, we handle every aspect of your project with comprehensive end-to-end expertise.
+
+Agile Process
+We use proven methodologies and maintain transparent communication throughout every project milestone.
+
+Long-term Support
+Our relationship doesn't end at launch. We provide ongoing maintenance and support to ensure continued success.
+
+Frequently Asked Questions
+Everything you need to know about working with us
+
+
+How long does a typical project take?
+
+
+What's included in your development service?
+
+
+Do you work with startups or only established companies?
+
+
+Can you help with AI and machine learning projects?
+
+
+What happens after my project is completed?
+
+
+How do you ensure project quality and timely delivery?
+
+Quick Connect
+Get started in 2 minutes
+
+1
+Connect →
+We'll reach out within 24 hours
+
+2
+Schedule Discovery Call
+30-minute strategy session
+
+🗓️ Free consultation
+🎯 Tailored strategy
+📊 Project roadmap
+Direct Contact
+Reach out personally
+
+hello@sparkbubble.com
+For project inquiries
+Connect on LinkedIn
+Professional networking
+Tell Us About Your Project
+Share your vision and we'll help bring it to life with cutting-edge technology and expert craftsmanship.
+
+Full Name*
+Email Address*
+Company
+
+Select budget range...
+
+Web Design
+
+Development
+
+AI & Machine Learning
+
+Digital Strategy
+Tell us about your vision, goals, target audience, timeline, and any specific requirements...
+
+Send Project Details
