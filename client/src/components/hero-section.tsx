@@ -10,7 +10,20 @@ export function HeroSection() {
 
   return (
     <section id="home" className="min-h-screen flex items-center relative overflow-hidden pt-20">
-      <div className="absolute inset-0 gradient-bg"></div>
+      {/* Background Video */}
+      <div className="absolute inset-0">
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          className="w-full h-full object-cover opacity-20"
+          onError={(e) => console.log('Video not found, using gradient background')}
+        >
+          <source src="/ss.mp4" type="video/mp4" />
+        </video>
+        <div className="absolute inset-0 bg-gradient-to-br from-background/80 via-background/60 to-background/80"></div>
+      </div>
       <div className="container mx-auto px-6 relative z-10">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div data-aos="fade-right" data-aos-duration="1000">
