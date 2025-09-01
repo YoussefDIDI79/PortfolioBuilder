@@ -104,6 +104,7 @@
 @layer base {
   * {
     @apply border-border;
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="white" stroke="black" stroke-width="1"/></svg>'), auto;
   }
 
   body {
@@ -112,6 +113,20 @@
 
   html {
     scroll-behavior: smooth;
+  }
+  
+  /* Custom cursor for dark theme */
+  html.dark * {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="white" stroke="gray" stroke-width="1"/></svg>'), auto;
+  }
+  
+  /* Hover cursor */
+  button, a, [role="button"], input, textarea, select {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="6" fill="white" stroke="black" stroke-width="1"/><circle cx="10" cy="10" r="3" fill="black"/></svg>'), pointer !important;
+  }
+  
+  html.dark button, html.dark a, html.dark [role="button"], html.dark input, html.dark textarea, html.dark select {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="6" fill="white" stroke="gray" stroke-width="1"/><circle cx="10" cy="10" r="3" fill="gray"/></svg>'), pointer !important;
   }
 }
 

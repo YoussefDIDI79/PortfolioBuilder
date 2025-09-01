@@ -1,0 +1,5 @@
+To add your video file, place 'ss.mp4' in one of these locations:
+- In the 'public' folder: public/ss.mp4 
+- In the project root: ss.mp4
+
+The website will automatically detect and play your video as background!

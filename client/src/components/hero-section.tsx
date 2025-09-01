@@ -17,12 +17,15 @@ export function HeroSection() {
           muted
           loop
           playsInline
-          className="w-full h-full object-cover opacity-20"
-          onError={(e) => console.log('Video not found, using gradient background')}
+          className="w-full h-full object-cover opacity-30"
+          onLoadStart={() => console.log('Video loading...')}
+          onError={(e) => console.log('Video not found at /ss.mp4, add your video file to public folder')}
         >
           <source src="/ss.mp4" type="video/mp4" />
+          <source src="./ss.mp4" type="video/mp4" />
+          <source src="../ss.mp4" type="video/mp4" />
         </video>
-        <div className="absolute inset-0 bg-gradient-to-br from-background/80 via-background/60 to-background/80"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-background/70 via-background/50 to-background/70"></div>
       </div>
       <div className="container mx-auto px-6 relative z-10">
         <div className="grid md:grid-cols-2 gap-12 items-center">
